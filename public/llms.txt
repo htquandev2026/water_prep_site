@@ -1,0 +1,22 @@
+# Water Operator Prep
+
+> Exam prep app for the Water Treatment I and Water Distribution I operator certification exams (US). 2,550 original practice questions, 28 step-by-step operator math types, 97 concept cards and a 100-question timed exam simulator. iPhone and iPad. Free to start; $49.99 per exam or $79.99 for both, one-time. Independent; not affiliated with WPI/ABC.
+
+## Pages
+
+- [Treatment exam](https://passwateroperator.com/water-treatment-operator-exam/)
+- [Distribution exam](https://passwateroperator.com/water-distribution-operator-exam/)
+- [Operator math](https://passwateroperator.com/water-operator-math/)
+- [Formula sheet](https://passwateroperator.com/water-operator-formula-sheet/)
+- [Free practice test](https://passwateroperator.com/water-operator-practice-test/)
+- [Treatment process (Treatment I)](https://passwateroperator.com/water-treatment-operator-exam/treatment-process/)
+- [Equipment operation & maintenance (Treatment I)](https://passwateroperator.com/water-treatment-operator-exam/equipment-operation-maintenance/)
+- [Laboratory analysis (Treatment I)](https://passwateroperator.com/water-treatment-operator-exam/laboratory-analysis/)
+- [Source water characteristics (Treatment I)](https://passwateroperator.com/water-treatment-operator-exam/source-water/)
+- [Safety, security & administration (Treatment I)](https://passwateroperator.com/water-treatment-operator-exam/safety-administration/)
+- [Distribution system components (Distribution I)](https://passwateroperator.com/water-distribution-operator-exam/distribution-system-components/)
+- [Installation, operation & repair (Distribution I)](https://passwateroperator.com/water-distribution-operator-exam/equipment-installation-repair/)
+- [Water quality monitoring (Distribution I)](https://passwateroperator.com/water-distribution-operator-exam/water-quality-monitoring/)
+- [Safety & public interaction (Distribution I)](https://passwateroperator.com/water-distribution-operator-exam/safety-public-interaction/)
+- [Support](https://passwateroperator.com/support/)
+- [Privacy policy](https://passwateroperator.com/privacy/)

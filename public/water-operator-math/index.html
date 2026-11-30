@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Operator Math: 14 Worked Examples</title>
+<meta name="description" content="Worked water operator math problems: gpm to MGD, the pounds formula, hypochlorite, detention time, CT, filtration rate, pipe volume, head and horsepower. Step by step, with common traps.">
+<link rel="canonical" href="https://passwateroperator.com/water-operator-math/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Water Operator Prep">
+<meta property="og:title" content="Water Operator Math: 14 Worked Examples">
+<meta property="og:description" content="Worked water operator math problems: gpm to MGD, the pounds formula, hypochlorite, detention time, CT, filtration rate, pipe volume, head and horsepower. Step by step, with common traps.">
+<meta property="og:url" content="https://passwateroperator.com/water-operator-math/">
+<meta property="og:image" content="https://passwateroperator.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B5CAD">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://passwateroperator.com/"}, {"@type": "ListItem", "position": 2, "name": "Operator math", "item": "https://passwateroperator.com/water-operator-math/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icon-192.png" alt="" width="34" height="34">Water Operator Prep</a><nav class="nav" aria-label="Main"><a href="/water-treatment-operator-exam/">Treatment exam</a><a href="/water-distribution-operator-exam/">Distribution exam</a><a href="/water-operator-math/" aria-current="page">Operator math</a><a href="/water-operator-formula-sheet/">Formula sheet</a><a href="/water-operator-practice-test/">Free practice test</a></nav></div></header>
+<main id="main">
+
+<section class="hero page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li>Operator math</li></ol></nav>
+  <h1>Water operator math: worked examples</h1>
+  <p class="lead">14 exam-style calculations for the water treatment and distribution exams, solved one
+  step at a time, with the trap that catches most people.</p>
+</div></section>
+<div class="wrap narrow">
+  <div class="callout teal"><p><strong>Three numbers to know cold:</strong> 1 ft³ = 7.48 gal ·
+  1 gal = 8.34 lb · 1 day = 1,440 min. Most wrong answers on the exam come from mixing these up.
+  The full list is on the <a href="/water-operator-formula-sheet/">formula sheet</a>.</p></div>
+  <ul class="toc"><li><a href="#gpm-mgd">Converting gpm to MGD</a></li><li><a href="#pounds">The pounds formula (chlorine feed)</a></li><li><a href="#hypochlorite">Pounds formula with % strength (HTH)</a></li><li><a href="#demand">Dose = demand + residual</a></li><li><a href="#detention">Detention time</a></li><li><a href="#round-tank">Round tank volume</a></li><li><a href="#filtration">Filtration rate</a></li><li><a href="#sor">Surface overflow rate</a></li><li><a href="#ct">CT and required residual</a></li><li><a href="#main">Disinfecting a new main</a></li><li><a href="#psi-ft">psi and feet of head</a></li><li><a href="#qav">Flow in a pipe (Q = A × V)</a></li><li><a href="#horsepower">Water and brake horsepower</a></li><li><a href="#removal">Percent removal</a></li></ul>
+  <article class="example" id="gpm-mgd"><h3>Converting gpm to MGD</h3><p>A well pump runs at 1,250 gpm all day. What is the flow in MGD?</p><code class="formula">MGD = gpm × 1,440 ÷ 1,000,000</code><ol><li>1,250 gpm × 1,440 min/day = 1,800,000 gal/day</li><li>1,800,000 ÷ 1,000,000 = 1.8 MGD</li></ol><p>Answer: <span class="ans">1.8 MGD</span></p><p class="callout warn"><strong>Trap:</strong> Putting gpm straight into an MGD formula is the most common unit mistake on the exam.</p></article><article class="example" id="pounds"><h3>The pounds formula (chlorine feed)</h3><p>A plant treats 2.5 MGD and needs a chlorine dose of 3.0 mg/L. How many pounds of chlorine per day?</p><code class="formula">lb/day = Flow (MGD) × Dose (mg/L) × 8.34</code><ol><li>2.5 × 3.0 × 8.34 = 62.55</li></ol><p>Answer: <span class="ans">62.6 lb/day</span></p><p class="callout warn"><strong>Trap:</strong> 8.34 is pounds per gallon. Do not swap it with 7.48, which is gallons per cubic foot.</p></article><article class="example" id="hypochlorite"><h3>Pounds formula with % strength (HTH)</h3><p>The same 62.55 lb/day of chlorine is fed as 65% calcium hypochlorite (HTH). How many pounds of HTH per day?</p><code class="formula">lb of product = lb of pure chemical ÷ (% strength ÷ 100)</code><ol><li>65% → 0.65</li><li>62.55 ÷ 0.65 = 96.2</li></ol><p>Answer: <span class="ans">96.2 lb/day of HTH</span></p><p class="callout warn"><strong>Trap:</strong> Divide by the strength. Multiplying gives a smaller number, which is always wrong: weaker product means you need more of it.</p></article><article class="example" id="demand"><h3>Dose = demand + residual</h3><p>Chlorine demand is 2.2 mg/L and you want a 0.8 mg/L residual. What dose should you feed?</p><code class="formula">Dose = Demand + Residual</code><ol><li>2.2 + 0.8 = 3.0 mg/L</li></ol><p>Answer: <span class="ans">3.0 mg/L</span></p></article><article class="example" id="detention"><h3>Detention time</h3><p>A basin is 60 ft long, 20 ft wide and 12 ft deep. Flow is 1.5 MGD. What is the detention time in minutes?</p><code class="formula">Detention time = Volume (gal) ÷ Flow (gal/min)</code><ol><li>Volume: 60 × 20 × 12 = 14,400 ft³</li><li>14,400 ft³ × 7.48 = 107,712 gal</li><li>Flow: 1,500,000 gal/day ÷ 1,440 = 1,041.7 gpm</li><li>107,712 ÷ 1,041.7 = 103.4 min</li></ol><p>Answer: <span class="ans">about 103 minutes</span></p><p class="callout warn"><strong>Trap:</strong> Volume and flow must use the same units. Skipping the ÷ 1,440 (or ÷ 24) step gives an answer in days.</p></article><article class="example" id="round-tank"><h3>Round tank volume</h3><p>A storage tank is 40 ft across and holds water 25 ft deep. How many gallons?</p><code class="formula">Volume (ft³) = 0.785 × D² × H; gallons = ft³ × 7.48</code><ol><li>0.785 × 40² = 0.785 × 1,600 = 1,256 ft²</li><li>1,256 × 25 = 31,400 ft³</li><li>31,400 × 7.48 = 234,872 gal</li></ol><p>Answer: <span class="ans">234,872 gallons</span></p><p class="callout warn"><strong>Trap:</strong> Square the diameter, not the radius, when you use 0.785.</p></article><article class="example" id="filtration"><h3>Filtration rate</h3><p>A filter is 20 ft by 25 ft and receives 1,000 gpm. What is the filtration rate?</p><code class="formula">Filtration rate = Flow (gpm) ÷ Area (ft²)</code><ol><li>Area: 20 × 25 = 500 ft²</li><li>1,000 ÷ 500 = 2.0 gpm/ft²</li></ol><p>Answer: <span class="ans">2.0 gpm/ft²</span></p></article><article class="example" id="sor"><h3>Surface overflow rate</h3><p>A 60-ft diameter clarifier receives 2.0 MGD. What is the surface overflow rate?</p><code class="formula">SOR = Flow (gpd) ÷ Surface area (ft²)</code><ol><li>Area: 0.785 × 60² = 2,826 ft²</li><li>2,000,000 ÷ 2,826 = 707.7 gpd/ft²</li></ol><p>Answer: <span class="ans">about 708 gpd/ft²</span></p><p class="callout warn"><strong>Trap:</strong> SOR uses gallons per day, not gpm.</p></article><article class="example" id="ct"><h3>CT and required residual</h3><p>T10 through the clearwell is 30 minutes and the free chlorine residual is 1.2 mg/L. What is the CT? If the required CT is 45, what residual do you need?</p><code class="formula">CT = Residual (mg/L) × T10 (min)</code><ol><li>1.2 × 30 = 36 mg·min/L</li><li>Required residual = 45 ÷ 30 = 1.5 mg/L</li></ol><p>Answer: <span class="ans">CT = 36; you need 1.5 mg/L</span></p><p class="callout warn"><strong>Trap:</strong> Use T10 (the time 10% of the water takes to pass through), not the theoretical detention time.</p></article><article class="example" id="main"><h3>Disinfecting a new main</h3><p>1,000 ft of new 8-inch main is to be disinfected at 25 mg/L using 65% HTH. How many pounds of HTH?</p><code class="formula">Gallons = 0.785 × D² × L × 7.48; lb = MG × mg/L × 8.34 ÷ strength</code><ol><li>8 in ÷ 12 = 0.667 ft</li><li>0.785 × 0.667² × 1,000 = 348.9 ft³</li><li>348.9 × 7.48 = 2,610 gal = 0.00261 MG</li><li>0.00261 × 25 × 8.34 = 0.544 lb of chlorine</li><li>0.544 ÷ 0.65 = 0.84 lb of HTH</li></ol><p>Answer: <span class="ans">about 0.84 lb of HTH</span></p><p class="callout warn"><strong>Trap:</strong> Convert inches to feet first. 8² instead of 0.667² makes the answer 144 times too big.</p></article><article class="example" id="psi-ft"><h3>psi and feet of head</h3><p>A gauge reads 60 psi. How many feet of head is that? And how many psi is 100 ft of water?</p><code class="formula">ft = psi × 2.31; psi = ft × 0.433</code><ol><li>60 × 2.31 = 138.6 ft</li><li>100 × 0.433 = 43.3 psi</li></ol><p>Answer: <span class="ans">138.6 ft; 43.3 psi</span></p></article><article class="example" id="qav"><h3>Flow in a pipe (Q = A × V)</h3><p>Water moves at 3 ft/s through a 12-inch pipe. What is the flow in gpm?</p><code class="formula">Q (cfs) = Area (ft²) × Velocity (ft/s); gpm = cfs × 448.8</code><ol><li>12 in = 1 ft; area = 0.785 × 1² = 0.785 ft²</li><li>0.785 × 3 = 2.355 cfs</li><li>2.355 × 448.8 = 1,057 gpm</li></ol><p>Answer: <span class="ans">about 1,057 gpm</span></p></article><article class="example" id="horsepower"><h3>Water and brake horsepower</h3><p>A pump delivers 500 gpm against 150 ft of total dynamic head at 75% efficiency. Find WHP and BHP.</p><code class="formula">WHP = gpm × head (ft) ÷ 3,960; BHP = WHP ÷ pump efficiency</code><ol><li>500 × 150 ÷ 3,960 = 18.9 WHP</li><li>18.9 ÷ 0.75 = 25.3 BHP</li></ol><p>Answer: <span class="ans">18.9 WHP; 25.3 BHP</span></p><p class="callout warn"><strong>Trap:</strong> Brake horsepower is always larger than water horsepower. If yours is smaller, you multiplied by the efficiency.</p></article><article class="example" id="removal"><h3>Percent removal</h3><p>Raw water turbidity is 12 NTU and filtered water is 0.3 NTU. What is the percent removal?</p><code class="formula">% removal = (In − Out) ÷ In × 100</code><ol><li>12 − 0.3 = 11.7</li><li>11.7 ÷ 12 × 100 = 97.5%</li></ol><p>Answer: <span class="ans">97.5%</span></p></article>
+  <h2>How to practice</h2>
+  <div class="prose"><ol>
+    <li>Write the formula down before you put numbers in it.</li>
+    <li>Convert every unit first: inches to feet, gpm to MGD, % to a decimal.</li>
+    <li>Check if the answer makes sense: more flow means more chemical, weaker product means more pounds.</li>
+    <li>Do a few problems every day rather than many the night before.</li>
+  </ol>
+  <p>The app has 28 math problem types with new numbers every time, step-by-step checking and a daily
+  math drill. Three types are free.</p></div>
+  <section class="band"><h2>Practice operator math step by step</h2><p>2,550 original questions, 28 step-by-step math problem types, a timed 100-question exam simulator and a daily study plan paced to your exam date. Free to start, works offline.</p><div class="cta-row"><span class="btn btn-light" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.53zM14.18 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>Coming soon to the App Store</span><a class="btn btn-outline-light" href="/water-operator-practice-test/">Try the free practice test</a></div></section>
+</div>
+</main>
+<footer><div class="wrap">
+<div class="foot-grid">
+  <div><h4>Water Operator Prep</h4><ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/water-operator-practice-test/">Free practice test</a></li>
+    <li><a href="/water-operator-math/">Operator math</a></li>
+    <li><a href="/water-operator-formula-sheet/">Formula sheet</a></li>
+    <li><a href="/support/">Support</a></li>
+    <li><a href="/privacy/">Privacy policy</a></li>
+  </ul></div>
+  <div><h4><a href="/water-treatment-operator-exam/">Water Treatment I</a></h4><ul><li><a href="/water-treatment-operator-exam/treatment-process/">Treatment process</a></li><li><a href="/water-treatment-operator-exam/equipment-operation-maintenance/">Equipment operation &amp; maintenance</a></li><li><a href="/water-treatment-operator-exam/laboratory-analysis/">Laboratory analysis</a></li><li><a href="/water-treatment-operator-exam/source-water/">Source water characteristics</a></li><li><a href="/water-treatment-operator-exam/safety-administration/">Safety, security &amp; administration</a></li></ul></div>
+  <div><h4><a href="/water-distribution-operator-exam/">Water Distribution I</a></h4><ul><li><a href="/water-distribution-operator-exam/distribution-system-components/">Distribution system components</a></li><li><a href="/water-distribution-operator-exam/equipment-installation-repair/">Installation, operation &amp; repair</a></li><li><a href="/water-distribution-operator-exam/water-quality-monitoring/">Water quality monitoring</a></li><li><a href="/water-distribution-operator-exam/safety-public-interaction/">Safety &amp; public interaction</a></li></ul></div>
+</div>
+<p class="disclaimer">Water Operator Prep is an independent study aid. It is not affiliated with, endorsed by or
+sponsored by Water Professionals International (WPI, formerly ABC), the EPA or any state certification
+board. All questions are original practice questions. Exam rules, fees and passing scores are set by your
+state program; confirm them with your certifying authority. © 2026 Water Operator Prep ·
+<a href="mailto:htquandev2026@gmail.com">htquandev2026@gmail.com</a></p>
+</div></footer>
+
+</body>
+</html>

@@ -31,16 +31,17 @@ the source.
   "Coming soon" to "Download", and the JSON-LD gets `downloadUrl`.
 - `PRICE_ONE`, `PRICE_BOTH`, `CONTACT`, `SITE_UPDATED` (sitemap lastmod).
 
-## Hosting: Cloudflare Pages
+## Hosting: GitHub Pages + Cloudflare DNS (same setup as vietnamese-learning.com)
 
-1. Push this folder to a GitHub repo.
-2. Cloudflare → Workers & Pages → Create → Pages → Connect to Git → pick the repo.
-   Framework: None · Build command: *(empty)* · Output directory: `public`.
-3. Custom domains → add `passwateroperator.com` and `www.passwateroperator.com`.
-4. Redirect `www` → apex: Rules → Redirect Rules → "Redirect from WWW to root" template.
-5. Google Search Console → add Domain property (DNS verification is automatic on
-   Cloudflare) → submit `https://passwateroperator.com/sitemap.xml`. Same in Bing
-   Webmaster Tools (it can import from GSC).
+1. Push to `main` → `.github/workflows/pages.yml` publishes `public/`.
+   Repo must be public; Settings → Pages → Source: **GitHub Actions**,
+   Custom domain `passwateroperator.com`, then **Enforce HTTPS**.
+2. Cloudflare DNS for `passwateroperator.com`, **DNS only** (grey cloud):
+   `A @` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+   `CNAME www` → `htquandev2026.github.io`.
+3. `build.py` writes `public/CNAME`. (`_headers` only applies on Cloudflare Pages.)
+4. Google Search Console → add Domain property → submit
+   `https://passwateroperator.com/sitemap.xml`. Same in Bing Webmaster Tools.
 
 ## App Store Connect
 

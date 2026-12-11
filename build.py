@@ -11,6 +11,7 @@ No dependencies except Pillow (icons and the share image).
 """
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -24,11 +25,11 @@ DOMAIN = 'https://passwateroperator.com'
 BRAND = 'Water Operator Prep'
 CONTACT = 'htquandev2026@gmail.com'
 # Set once the app is live, e.g. 'https://apps.apple.com/app/water-operator-exam-prep/id...'
-APP_STORE = None
+APP_STORE = 'https://apps.apple.com/us/app/pass-water-operator/id6840890128'
 GOOGLE_PLAY = None
 PRICE_ONE = '$49.99'
 PRICE_BOTH = '$79.99'
-SITE_UPDATED = '2026-11-30'
+SITE_UPDATED = '2026-12-11'
 # Google Search Console HTML-tag token, only if you verify with the meta tag
 # instead of DNS (DNS is easier on Cloudflare).
 GSC_VERIFY = None
@@ -378,6 +379,8 @@ def page(path, title, desc, body, *, ld=(), quiz=False, priority='0.7', index=Tr
     canon = url(path)
     verify = f'<meta name="google-site-verification" content="{GSC_VERIFY}">' if GSC_VERIFY else ''
     robots = '' if index else '<meta name="robots" content="noindex">'
+    m = re.search(r'/id(\d+)', APP_STORE or '')
+    banner = f'<meta name="apple-itunes-app" content="app-id={m.group(1)}">' if m else ''
     out = f'''<!doctype html>
 <html lang="en">
 <head>
@@ -386,7 +389,7 @@ def page(path, title, desc, body, *, ld=(), quiz=False, priority='0.7', index=Tr
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{canon}">
-{robots}{verify}
+{robots}{verify}{banner}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{BRAND}">
 <meta property="og:title" content="{e(title)}">
